@@ -1,0 +1,15 @@
+{
+  "name": "bagibagi-roblox-webhook",
+  "version": "1.0.0",
+  "description": "Webhook untuk notifikasi donasi BagiBagi.co ke Roblox",
+  "main": "api/bagibagi.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
